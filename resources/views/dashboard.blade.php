@@ -1,8 +1,9 @@
 <x-app-layout>
     <x-slot name="header">
-        <h2 class="font-semibold text-xl text-gray-800 leading-tight">
-            {{ __('Dashboard') }}
-        </h2>
+        <h1>Dashboard</h1>
+<p>Total Products: {{ $totalProducts }}</p>
+<p>Total Quantity: {{ $totalQuantity }}</p>
+<p>Total Inventory Value: ${{ number_format($totalValue, 2) }}</p>
     </x-slot>
 
     <div class="py-12">
